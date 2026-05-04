@@ -1,0 +1,4 @@
+/home/brunobh/RiderProjects/Conversor_temperatura/publish/Conversor_temperatura.pdb
+/home/brunobh/RiderProjects/Conversor_temperatura/publish/libHarfBuzzSharp.so
+/home/brunobh/RiderProjects/Conversor_temperatura/publish/libSkiaSharp.so
+/home/brunobh/RiderProjects/Conversor_temperatura/publish/Conversor_temperatura
